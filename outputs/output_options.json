@@ -1,0 +1,98 @@
+{
+    "messages": [
+      {
+        "id": "91aabcd3-c8d6-4d70-aa56-22568a9e5aca",
+        "createdAt": "2025-12-23T23:29:07.601Z",
+        "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+        "userId": "user_01KD6BQX3EDRNPFH338C2PFBXJ",
+        "payload": {
+          "type": "text",
+          "text": "Hello! I'm WorkMate, your Staff Assistant. How can I help you today with IT Support or HR Services?"
+        }
+      },
+      {
+        "id": "51fe603b-22cc-427b-9584-7059580a2aa6",
+        "createdAt": "2025-12-23T23:29:00.898Z",
+        "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+        "userId": "1",
+        "payload": {
+          "type": "text",
+          "text": "hello"
+        }
+      },
+      {
+        "id": "ea5141b5-9ce8-4b9f-b173-48c41f6fb922",
+        "createdAt": "2025-12-23T23:10:32.111Z",
+        "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+        "userId": "1",
+        "payload": {
+          "type": "text",
+          "text": "who are you"
+        }
+      },
+      {
+        "id": "ee98bbf5-327f-49a5-99d1-aad3da671896",
+        "createdAt": "2025-12-23T23:09:35.736Z",
+        "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+        "userId": "user_01KD6BQX3EDRNPFH338C2PFBXJ",
+        "payload": {
+          "type": "choice",
+          "text": "What is your HR need?",
+          "options": [
+            {"label": "Check Balance", "value": "Check Balance"},
+            {"label": "New vacation Request", "value": "New vacation Request"}
+          ]
+        }
+      },
+      {
+        "id": "cd21eee8-72ad-4681-92c7-d3cbd6149a70",
+        "createdAt": "2025-12-23T23:09:28.800Z",
+        "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+        "userId": "1",
+        "payload": {
+          "type": "text",
+          "text": "who are you"
+        }
+      },
+      {
+        "id": "663f6a6a-9865-4c65-a0e6-80a2fd3e8ce6",
+        "createdAt": "2025-12-23T22:46:42.504Z",
+        "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+        "userId": "user_01KD6BQX3EDRNPFH338C2PFBXJ",
+        "payload": {
+          "type": "choice",
+          "text": "What is your HR need?",
+          "options": [
+            {"label": "Check Balance", "value": "Check Balance"},
+            {"label": "New vacation Request", "value": "New vacation Request"}
+          ]
+        }
+      },
+      {
+        "id": "1cfd104e-cf3d-418c-8481-371ac7c31ea3",
+        "createdAt": "2025-12-23T22:46:37.358Z",
+        "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+        "userId": "1",
+        "payload": {
+          "type": "text",
+          "text": "hi"
+        }
+      },
+      {
+        "id": "be4518ae-8bc0-479e-8859-78e825541ead",
+        "createdAt": "2025-12-23T22:21:13.831Z",
+        "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+        "userId": "user_01KD6BQX3EDRNPFH338C2PFBXJ",
+        "payload": {
+          "type": "choice",
+          "text": "What is your HR need?",
+          "options": [
+            {"label": "Check Balance", "value": "Check Balance"},
+            {"label": "New vacation Request", "value": "New vacation Request"}
+          ]
+        }
+      }
+    ],
+    "meta": {}
+  }
+  

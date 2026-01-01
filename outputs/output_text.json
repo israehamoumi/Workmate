@@ -1,0 +1,18 @@
+{
+  "type": "message_created",
+  "data": {
+    "id": "58b86a57-5422-43a6-98f9-963a00b8a1bf",
+    "conversationId": "conv_01KD6J034KD91BK7V0HZK28XZ6",
+    "userId": "user_01KD6BQX3EDRNPFH338C2PFBXJ",
+    "createdAt": "2025-12-23T22:19:26.462Z",
+    "payload": {
+      "type": "choice",
+      "text": "Hello, I'm workMate your Virtual Assistant, what type of issue do you have?",
+      "options": [
+        { "label": "IT Support", "value": "IT Support" },
+        { "label": "HR Services", "value": "HR Services" }
+      ]
+    },
+    "isBot": true
+  }
+}
